@@ -1,0 +1,139 @@
+header {
+  background-color: #333;
+  padding-top: 10px;
+}
+
+nav {
+  background-color: #333333c4;
+}
+
+nav ul {
+  list-style: none;
+  justify-content: flex-end;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap; /* biar pas layar sempit link turun */
+  margin: 0;
+  padding: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px; /* agak lebih kecil biar muat di HP */
+  padding: 5px 15px;
+  display: inline-block;
+}
+
+main {
+  padding: 20px;
+}
+
+h1 {
+  color: aqua;
+  text-align: left;
+  padding-left: 20px;
+  font-size: 24px;
+}
+
+section {
+  padding: 10px;
+  text-align: center;
+}
+
+img {
+  height: auto;
+  max-width: 100%; /* biar gambar ikut layar HP */
+  width: 300px;     /* default ukuran di laptop */
+  display: block;
+  margin: 0 auto;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon {
+  width: 30px;
+  height: 30px;
+  background-size: cover;
+  background-position: center;
+}
+
+.whatsapp {
+  background-image: url("wa.png");
+}
+
+.email {
+  background-image: url("email.jpg");
+}
+
+.contact-text {
+  font-size: 16px;
+  line-height: 1;
+}
+
+ol {
+  list-style: none;
+  text-align: center;
+}
+
+.map-container {
+  position: relative;
+  width: 100%;           /* penuh sesuai layar */
+  padding-bottom: 56.25%; /* rasio 16:9 (450/800). Bisa diubah kalau mau lebih tinggi */
+  height: 0;
+  overflow: hidden;
+  border-radius: 10px;   /* opsional, biar sudutnya melengkung */
+}
+
+.map-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;   /* ikut lebar container */
+  height: 100%;  /* ikut tinggi container */
+}
+
+
+/* 🌟 Media Query buat HP */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column; /* menu ditumpuk ke bawah */
+    align-items: center;
+    gap: 10px;
+  }
+
+  h1 {
+    text-align: center; /* judul di tengah */
+    padding-left: 0;
+    font-size: 20px;
+  }
+
+  img {
+    width: 80%; /* gambar lebih besar di HP */
+  }
+}
+
+
